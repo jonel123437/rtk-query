@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "name": "Carroll Douglas",
+      "id": 1
+    },
+    {
+      "name": "Edgar Hauck",
+      "id": 2
+    }
+  ],
+  "albums": [
+    {
+      "userId": 1,
+      "title": "Handcrafted Wooden Chicken",
+      "id": 1
+    },
+    {
+      "userId": 2,
+      "title": "Sleek Soft Computer",
+      "id": 2
+    }
+  ],
+  "photos": [
+    {
+      "albumId": 1,
+      "url": "https://picsum.photos/seed/b412a203-39d6-4dc9-8d42-ffc3299ffda4/150/150",
+      "id": 1
+    },
+    {
+      "albumId": 1,
+      "url": "https://picsum.photos/seed/984382cf-24b1-48b4-8d90-35dfb639d121/150/150",
+      "id": 2
+    }
+  ]
+}
